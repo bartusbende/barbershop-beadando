@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta name="description" content="Professzionális Barber Shop szolgáltatások - Bartus Bende vizsgamunkája">
+    <meta name="author" content="Bartus Bende">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fodrászok</title>
+    <link rel="icon" type="image/x-icon" href="pictures/header-logo.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>  
+    
+    <header class="title open-sans">
+        <img src="pictures/header-logo.png" alt="Bal ikon" class="header-icon">
+        
+        <span class="header-text">Barber Shop</span>
+        
+        <img src="pictures/header-logo.png" alt="Jobb ikon" class="header-icon">
+    </header>
+
+    <nav class="navbar">
+        <ul class="menu">
+            <li class="first"><a href="index.html">Fodrászok</a></li>
+            <li class="second"><a href="munkáink.html">Munkáink</a></li>
+            <li class="third"><a href="árak.html">Árak</a></li>
+            <li class="fourth"><a href="időpontfoglalás.html">Időpontfoglalás</a></li>
+            <li class="fifth"><a href="kvíz.html">Kvíz</a></li>
+        </ul>
+    </nav>
+    
+    <div class="gallery-container">
+
+        <button class="nav-btn prev-btn" onclick="slide(-1)">&#10094;</button>
+
+        <section class="slider-wrapper">
+            <div class="slider" id="imageSlider">
+                <div><img src="pictures/1.png" alt="Munka 1"></div>
+                <div><img src="pictures/2.png" alt="Munka 2"></div>
+                <div><img src="pictures/3.png" alt="Munka 3"></div>
+                <div><img src="pictures/4.png" alt="Munka 4"></div>
+                <div><img src="pictures/5.png" alt="Munka 5"></div>
+                <div><img src="pictures/6.png" alt="Munka 6"></div>
+                <div><img src="pictures/7.png" alt="Munka 7"></div>
+                <div><img src="pictures/8.png" alt="Munka 8"></div>
+            </div>
+        </section>
+
+        <button class="nav-btn next-btn" onclick="slide(1)">&#10095;</button>
+        
+    </div>
+
+    <script src="js/lapozó.js"></script>
+
+    <footer class="ending open-sans">
+        <p>Az oldal kizárólag tanulmányi célú.</p>
+        <p>&copy; 2025 Bartus Bende</p>
+    </footer>
+</body>
+</html>

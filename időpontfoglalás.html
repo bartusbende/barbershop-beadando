@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta name="description" content="Professzionális Barber Shop szolgáltatások - Bartus Bende vizsgamunkája">
+    <meta name="author" content="Bartus Bende">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Időpontfoglalás</title>
+    <link rel="icon" type="image/x-icon" href="pictures/header-logo.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <header class="title open-sans">
+        <img src="pictures/header-logo.png" alt="Bal ikon" class="header-icon">
+        <span class="header-text">Barber Shop</span>
+        <img src="pictures/header-logo.png" alt="Jobb ikon" class="header-icon">
+    </header>
+
+    <nav class="navbar">
+        <ul class="menu">
+            <li class="first"><a href="index.html">Fodrászok</a></li>
+            <li class="second"><a href="munkáink.html">Munkáink</a></li>
+            <li class="third"><a href="árak.html">Árak</a></li>
+            <li class="fourth"><a href="időpontfoglalás.html">Időpontfoglalás</a></li>
+            <li class="fifth"><a href="kvíz.html">Kvíz</a></li>
+        </ul>
+    </nav>
+
+    <form id="foglalasForm" class="form-container" action="https://httpbin.org/post" method="POST">
+        
+        <div class="form-group">
+            <label for="nev">Teljes név:</label>
+            <input type="text" id="nev" name="nev" placeholder="Pl. Bartus Bende">
+        </div>
+
+        <div class="form-group">
+            <label for="email">E-mail cím:</label>
+            <input type="email" id="email" name="email" placeholder="Pl. pelda@gmail.com">
+        </div>
+
+        <div class="form-group">
+            <label for="szul_datum">Születési dátum:</label>
+            <input type="date" id="szul_datum" name="szul_datum">
+        </div>
+
+        <div class="form-group">
+            <label for="kor">Kor:</label>
+            <input type="number" id="kor" name="kor" placeholder="Pl. 15" min="6" max="100">
+        </div>
+
+        <div class="form-group">
+            <label for="telefon">Telefonszám:</label>
+            <input type="tel" id="telefon" name="telefon" placeholder="Pl. 06304441335">
+        </div>
+
+        <div class="form-group">
+            <label for="idopont">Kívánt időpont:</label>
+            <input type="datetime-local" id="idopont" name="idopont">
+        </div>
+
+        <div class="form-group">
+            <label for="fodrasz">Fodrász:</label>
+            <select id="fodrasz" name="fodrász">
+                <option value="">--Válasszon a fodrászok közül--</option>
+                <option value="Fodor Balázs">Fodor Balázs</option>
+                <option value="Bartus Bende">Bartus Bende</option>
+                <option value="Tóth Kristóf">Tóth Kristóf</option>
+            </select> 
+        </div>
+
+        <div class="form-group">
+            <label for="kategoria">Kategória:</label>
+            <select id="kategoria" name="kategoria" onchange="arSzamolas()"> 
+                <option value="" data-price="0">--Válasszon az opciók közül--</option>
+                <option value="Férfi hajvágás" data-price="7.200">Férfi hajvágás</option>
+                <option value="Hajvágás + Szakálligazítás" data-price="10.600">Hajvágás + Szakálligazítás</option>
+                <option value="Hajvágás + Szakálligazítás + Szakállfestés" data-price="13.700">Hajvágás + Szakálligazítás + Szakállfestés</option>
+                <option value="Szakálligazítás + Szakállfestés" data-price="8.300">Szakálligazítás + Szakállfestés</option>
+                <option value="Szakálligazítás" data-price="4.700">Szakálligazítás</option>
+                <option value="Apa + Fia hajvágás (6 éves kortól)" data-price="12.800">Apa + Fia hajvágás (6 éves kortól)</option>
+                <option value="Gyermek hajvágás (6 éves kortól)" data-price="7.200">Gyermek hajvágás (6 éves kortól)</option>
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="megjegyzes">Megjegyzés (opcionális):</label>
+            <textarea id="megjegyzes" name="megjegyzes" rows="3"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Fizetési mód:</label> 
+            <input type="radio" id="cash" name="payment" value="cash" checked>
+            <label for="cash" class="radio-label">Készpénz</label>
+            
+            <input type="radio" id="card" name="payment" value="card">
+            <label for="card" class="radio-label">Bankkártya</label>
+        </div>
+
+        <div class="form-group">
+            <input type="checkbox" id="gdpr" name="gdpr">
+            <label for="gdpr" class="checkbox-label">Elfogadom az <a href="#">adatkezelési szabályzatot</a>.</label>
+        </div>
+        
+        <div id="ar-kijelzo" class="price-display">Várható összeg: <span>0</span> Ft</div>
+        
+        <div id="hiba-doboz"></div>
+
+        <div class="form-group center-btn">
+            <button type="submit" class="btn-submit">Foglalás elküldése</button>
+        </div>
+
+    </form>
+    <footer class="ending open-sans">
+        <p>Az oldal kizárólag tanulmányi célú.</p>
+        <p>&copy; 2025 Bartus Bende</p>
+    </footer>
+    <script src="js/szamolo.js"></script>
+    <script src="js/validacio.js"></script>
+</body>
+</html>

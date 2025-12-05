@@ -1,0 +1,97 @@
+/* ALAPBEÁLLÍTÁSOK */
+body { margin: 0; font: 1.6 "Open Sans", sans-serif; background: #f4f4f4; color: #333; overflow-x: hidden; }
+ul { list-style: none; padding: 0; margin: 0; }
+a { text-decoration: none; color: inherit; transition: .2s; }
+img { display: block; max-width: 100%; object-fit: cover; }
+
+/* FEJLÉC & MENÜ */
+.title { display: flex; justify-content: space-between; align-items: center; padding: 15px 5%; background: #1a1a1a; color: #fff; font: 700 2.5rem sans-serif; }
+.header-text { flex: 1; text-align: center; }
+.header-icon { height: 100px; width: auto; }
+.navbar { background: #333; padding: 10px 0; }
+.menu { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; }
+.menu a { color: #fff; font-weight: 600; font-size: 1rem; }
+.menu a:hover { color: #ddd; }
+
+/* TARTALOM (GRID & KÁRTYÁK) */
+.fodraszok { max-width: 900px; margin: 40px auto; padding: 20px; display: grid; gap: 40px; }
+.fodraszdoboz { background: #fff; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.08); border: 1px solid #eee; overflow: hidden; }
+.fodraszdoboz-header { background: #222; color: #fff; padding: 15px; font-weight: 700; display: flex; justify-content: space-between; flex-wrap: wrap; }
+.fodraszdoboz-leiras { padding: 25px; display: flex; gap: 30px; align-items: center; }
+.leiras-szoveg { flex: 1; text-align: justify; font-style: italic; color: #555; }
+.fodraszdoboz-leiras img { width: 250px; height: 250px; border-radius: 10px; border: 3px solid #555; flex-shrink: 0; object-position: top; }
+
+/* ÁRLISTA */
+.ar-sor { display: flex; justify-content: space-between; align-items: center; padding: 15px; border-bottom: 1px solid #e0e0e0; }
+.ar-sor:hover { background: #fafafa; }
+.szolg-nev { font-weight: 700; display: block; margin-bottom: 5px; }
+.szolg-leiras { font-size: .9em; color: #666; font-style: italic; }
+.veg-ar { font-weight: 600; white-space: nowrap; margin-left: 10px; }
+
+/* GALÉRIA */
+.gallery-container { position: relative; width: 95%; max-width: 790px; margin: 50px auto; }
+.slider-wrapper { overflow: hidden; background: #fff; border-radius: 15px; padding: 20px 0; }
+.slider { display: flex; gap: 20px; align-items: center; transition: transform .5s ease-in-out; }
+.slider div { flex: 0 0 250px; height: 350px; border: 2px solid #e0e0e0; border-radius: 8px; opacity: .5; transform: scale(.9); transition: .5s; }
+.slider div.active { opacity: 1; transform: scale(1); border-color: #333; }
+.slider img { width: 100%; height: 100%; }
+.nav-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255, 255, 255, 0.6); color: #333; border: 2px solid #333; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; z-index: 9; font-weight: bold; display: flex; justify-content: center; align-items: center; }
+.prev-btn { left: -15px; }
+.next-btn { right: -15px; }
+
+/* ŰRLAP ALAPOK */
+.form-container { width: 90%; max-width: 600px; margin: 40px auto; padding: 25px; background: #fff; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+.form-group { margin-bottom: 15px; }
+.form-group label { display: block; font-weight: 700; margin-bottom: 5px; color: #333; }
+
+/* INPUTOK - Csak a szélességet állítjuk, hogy ne lógjon ki, minden más alapértelmezett */
+.form-group input:not([type=radio]):not([type=checkbox]), .form-group select, .form-group textarea { width: 100%; box-sizing: border-box; }
+.form-group textarea { resize: vertical; }
+
+/* Checkbox/Radio elrendezés (hogy egymás mellett legyenek) */
+.form-group:has(input[type=radio]) { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.form-group:has(input[type="checkbox"]) { display: flex; align-items: center; gap: 10px; margin-bottom: 20px; }
+.radio-label, .checkbox-label { margin: 0 !important; font-weight: 400 !important; cursor: pointer; }
+
+/* Ár kijelző */
+.price-display { display: block; width: 100%; text-align: right; font-weight: 700; border-top: 2px solid #eee; padding-top: 15px; margin-top: 20px; font-size: 1.1rem; }
+.price-display span { color: #c59d5f; font-size: 1.3em; }
+
+/* GOMB */
+.btn-submit { background: #333; color: #fff; padding: 12px; width: 100%; border: none; border-radius: 5px; cursor: pointer; font-weight: 700; text-transform: uppercase; margin-top: 10px; transition: background 0.3s; }
+.btn-submit:hover { background: #555; }
+
+/* HIBAÜZENET (EGY SORBAN) */
+#hiba-doboz { color: red; font-weight: bold; text-align: center; margin-bottom: 15px; display: none; }
+
+/* LÁBLÉC */
+.ending { display: flex; justify-content: center; align-items: center; flex-direction: column; padding: 20px; background: #333; color: #fff; text-align: center; }
+
+/* --- KVÍZ OLDAL STÍLUSOK --- */
+.quiz-container { max-width: 800px; margin: 40px auto; background: #fff; padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+.quiz-header { text-align: center; margin-bottom: 30px; border-bottom: 2px solid #c59d5f; padding-bottom: 15px; }
+.question-card { margin-bottom: 25px; border: 1px solid #eee; padding: 20px; border-radius: 8px; }
+.question-title { font-weight: 700; color: #333; margin-bottom: 15px; display: block; font-size: 1.1rem; }
+
+/* Válaszlehetőségek stílusa */
+.answers label { display: block; padding: 10px; margin: 5px 0; background: #f9f9f9; border-radius: 5px; cursor: pointer; transition: 0.2s; border: 1px solid transparent; }
+.answers label:hover { background: #eee; }
+.answers input { margin-right: 10px; }
+
+/* Eredményjelző színek */
+.correct { background-color: #d4edda !important; border-color: #c3e6cb !important; color: #155724; }
+.incorrect { background-color: #f8d7da !important; border-color: #f5c6cb !important; color: #721c24; }
+
+.result-box { text-align: center; font-size: 1.5rem; font-weight: bold; margin-top: 20px; padding: 15px; display: none; }
+
+@media (max-width: 768px) {
+    .title { flex-direction: column; font-size: 2rem; }
+    .header-icon { height: 60px; margin: 10px 0; }
+    .fodraszdoboz-leiras { flex-direction: column-reverse; text-align: center; }
+    .fodraszdoboz-leiras img { width: 100%; height: auto; max-width: 300px; }
+    .ar-sor { flex-direction: column; align-items: flex-start; }
+    .veg-ar { align-self: flex-end; margin-top: 5px; }
+    .nav-btn { width: 30px; height: 30px; font-size: 14px; }
+    .prev-btn { left: -10px; }
+    .next-btn { right: -10px; }
+}

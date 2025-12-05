@@ -1,0 +1,26 @@
+Név: Bartus Bende
+Weboldal címe: https://bartusbende.github.io/barbershop-beadando/
+Téma leírása:
+Ez egy modern Barber Shop weboldala, amely reszponzív felületen mutatja be a fodrászokat és referenciamunkáikat. Az oldal lehetőséget biztosít dinamikus árkalkulációval egybekötött időpontfoglalásra, valamint egy interaktív kvíz segítségével a látogatók tesztelhetik tudásukat a szakmáról.
+
+Saját JavaScript kódok leírása:
+
+1. Interaktív Kvíz (js/kviz.js) 
+Ez a program értékeli ki a látogatók válaszait. A kód egy ciklussal (for loop) végigmegy az 5 kérdésen, és megvizsgálja a kiválasztott rádiógombok értékét. Ha az érték "correct", a program növeli a pontszámot és a DOM manipuláció segítségével zöld stílust ad a válasznak (classList.add), ha rossz, akkor pirosat. A végén dinamikusan kiírja az eredményt.
+
+2. Űrlap validáció (js/validacio.js)
+A szkript az űrlap 'submit' eseményére fut le. Az event.preventDefault() segítségével megakadályozza az űrlap alapértelmezett elküldését, amíg leellenőrzi a mezőket (név hossza, email megléte, korhatár 6-100 év között, GDPR checkbox). Ha hibát talál, hibaüzenetet ír ki; ha minden helyes, sikeres visszajelzést ad és törli a mezőket.
+
+3. Árkalkulátor (js/szamolo.js):
+Az időpontfoglalásnál a szolgáltatás-választó legördülő menü (select) változását figyeli. A HTML-ben egyedi 'data-price' attribútumban tárolt árakat olvassa ki a kiválasztott opciónál, és ezt írja ki valós időben a felhasználónak.
+
+4. Képgaléria lapozó (js/lapozó.js):
+A "Munkáink" oldalon található slider vezérlése. A gombokkal egy index változót módosítunk, és az 'active' class áthelyezésével, valamint CSS transform (translateX) eltolással jelenítjük meg a megfelelő képet.
+
+Egyedi fonttípus:
+Open Sans (Google Fonts) - A <head> részben linkelve és a CSS-ben globálisan alkalmazva.
+
+Felhasznált források:
+- Képek: Saját képek, AI generált
+- Betűtípus: Google Fonts (Open Sans).
+- Szöveg: AI generált

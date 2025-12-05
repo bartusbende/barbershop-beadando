@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta name="description" content="Professzionális Barber Shop szolgáltatások - Bartus Bende vizsgamunkája">
+    <meta name="author" content="Bartus Bende">
+    <meta charset="UTF-8">
+    <title>Értékelés</title>
+    <link rel="icon" type="image/x-icon" href="pictures/header-logo.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <header class="title open-sans">
+        <img src="pictures/header-logo.png" alt="Bal ikon" class="header-icon">
+        
+        <span class="header-text">Barber Shop</span>
+        
+        <img src="pictures/header-logo.png" alt="Jobb ikon" class="header-icon">
+    </header>
+
+    <nav class="navbar">
+        <ul class="menu">
+            <li class="first"><a href="index.html">Fodrászok</a></li>
+            <li class="second"><a href="munkáink.html">Munkáink</a></li>
+            <li class="third"><a href="árak.html" style=>Árak</a></li>
+            <li class="fourth"><a href="időpontfoglalás.html">Időpontfoglalás</a></li>
+            <li class="fifth"><a href="kvíz.html">Kvíz</a></li>
+        </ul>
+    </nav>
+
+    <div class="quiz-container open-sans">
+        <div class="quiz-header">
+            <h2>Teszteld a tudásod!</h2>
+            <p>Mennyire ismered a borbély szakmát?</p>
+        </div>
+
+        <form id="barberQuiz">
+            
+            <div class="question-card">
+                <span class="question-title">1. Mit jelent a 'fade' kifejezés a modern férfi hajvágásban?</span>
+                <div class="answers">
+                    <label><input type="radio" name="q1" value="correct"> Fokozatos átmenet a rövid és a hosszabb haj között</label>
+                    <label><input type="radio" name="q1" value="wrong"> Egyenletes hosszúságú hajvágás az egész fejen</label>
+                    <label><input type="radio" name="q1" value="wrong"> A haj teljes leborotválása kopaszra</label>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <span class="question-title">2. Melyik fehérje alkotja a hajszálak szerkezetének nagy részét?</span>
+                <div class="answers">
+                    <label><input type="radio" name="q2" value="wrong"> Kollagén</label>
+                    <label><input type="radio" name="q2" value="correct"> Keratin</label>
+                    <label><input type="radio" name="q2" value="wrong"> Melanin</label>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <span class="question-title">3. Mire szolgál a fogazott élű ritkító olló?</span>
+                <div class="answers">
+                    <label><input type="radio" name="q3" value="wrong"> A haj hosszának jelentős rövidítésére</label>
+                    <label><input type="radio" name="q3" value="wrong"> A hajvégek töredezettségének megszüntetésére</label>
+                    <label><input type="radio" name="q3" value="correct"> A haj tömegének csökkentésére és texturálására</label>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <span class="question-title">4. Mi a történelmi jelentése a borbélyrúd (Barber Pole) piros és fehér színeinek?</span>
+                <div class="answers">
+                    <label><input type="radio" name="q4" value="correct"> A vér és a kötszer (sebészeti múlt)</label>
+                    <label><input type="radio" name="q4" value="wrong"> A tűz és a víz</label>
+                    <label><input type="radio" name="q4" value="wrong"> A nappal és az éjszaka</label>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <span class="question-title">5. Miért használnak meleg törölközőt (hot towel) borotválás előtt?</span>
+                <div class="answers">
+                    <label><input type="radio" name="q5" value="wrong"> Hogy a bőr pórusai összehúzódjanak</label>
+                    <label><input type="radio" name="q5" value="correct"> A szőrszálak felpuhítása és a pórusok kitágítása érdekében</label>
+                    <label><input type="radio" name="q5" value="wrong"> Hogy fertőtlenítsék az arcbőrt</label>
+                </div>
+            </div>
+
+            <button type="button" class="btn-submit" onclick="checkResults()">Kiértékelés</button>
+            
+            <div id="resultBox" class="result-box"></div>
+        </form>
+    </div>
+
+<footer class="ending open-sans">
+    <p>Az oldal kizárólag tanulmányi célú.</p>
+    <p>&copy; 2025 Bartus Bende</p>
+</footer>
+
+    <script src="js/kviz.js"></script>
+
+</body>
+</html>
